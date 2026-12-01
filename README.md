@@ -385,7 +385,7 @@ The file [DeProjMethods.md](DeProjMethods.md) documents the methods you can run 
 
 ## Extensions
 
-* Deproj has been implemented in python, see [`deprojpy`](https://pypi.org/project/deprojpy/) module, available on github: [deprojpy github repository](https://github.com/zen-laboratory/DeProjPy).
+* Deproj has been implemented in python, see [`deprojpy`](https://pypi.org/project/deprojpy/) module and extended with more input image modes and postprocessing utilities, available on github: [deprojpy github repository](https://github.com/zen-laboratory/DeProjPy).
 * Deprojpy is being integrated in [FishFeats](https://gletort.github.io/FishFeats/), a napari plugin for streamline quantification of RNA content and immuno staining at the single-cell level in 3D tissue.
 
 
